@@ -58,5 +58,5 @@ button:disabled { cursor: not-allowed; opacity: .55; }
 .modal::backdrop { background: rgba(13, 24, 19, .58); }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
 
-/* 余治し brand mark */
+/* 余なおし brand mark */
 .brand-mark{font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif;font-weight:700;letter-spacing:-.04em;}

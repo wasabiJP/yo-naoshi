@@ -2,7 +2,7 @@ const DB_NAME='daily-growth-db', DB_VERSION=2;
 const stores=['habits','habit_logs','knowledge_logs','expenses','sleep_logs','weekly_reviews','point_transactions','rewards','reward_redemptions','settings'];
 const defaults=[
  {id:'H01',name:'23時に趣味を終了する',detail:'きりのいいところで中断して入眠準備へ',points:10},
- {id:'H02',name:'23時半以降スマホを使わない',detail:'スマホはベッドに持ち込まない',points:15},
+ {id:'H02',name:'23:30以降スマホを使わない',detail:'スマホはベッドに持ち込まない',points:15},
  {id:'H03',name:'24時までにベッドに入る',detail:'眠れたかではなく、入床する行動を評価',points:15},
  {id:'H04',name:'新しい知識を10分調べて記録',detail:'小さな発見で十分',points:20}
 ];
