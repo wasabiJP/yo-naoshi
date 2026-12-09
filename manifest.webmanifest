@@ -1,0 +1,14 @@
+{
+  "name": "余治し（よなおし）",
+  "short_name": "余治し",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f1",
+  "theme_color": "#18251f",
+  "description": "余治し（よなおし）。自分を少しずつ治し、整えるための習慣・知識・支出・睡眠・ご褒美の記録アプリ。",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
