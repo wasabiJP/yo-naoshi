@@ -60,3 +60,7 @@ button:disabled { cursor: not-allowed; opacity: .55; }
 
 /* 余なおし brand mark */
 .brand-mark{font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif;font-weight:700;letter-spacing:-.04em;}
+
+/* Record edit actions */
+.record-actions{display:flex;align-items:center;justify-content:flex-end;gap:12px;white-space:nowrap;}
+.record-actions .text-button{padding:4px 0;}
